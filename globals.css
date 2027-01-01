@@ -1,0 +1,7 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #17212b; }
+main { max-width: 380px; margin: 0 auto; padding: 48px 20px; }
+form { display: grid; gap: 12px; }
+input, button { font: inherit; padding: 12px; border-radius: 8px; border: 1px solid #c5ced6; }
+button { background: #0b63ce; color: #fff; border: 0; cursor: pointer; }
+button:disabled { opacity: .6; }
+button.link { background: none; color: #0b63ce; }
